@@ -1,0 +1,9 @@
+id,title,description,type
+1,Improve login security,Users need two-factor authentication,Feature
+2,Add online payment,Customers want to pay using credit cards,Feature
+3,Fix checkout error,Checkout fails when users submit payment,Bug
+4,Improve dashboard,Dashboard takes too long to load,Improvement
+5,Export reports,Managers need to download monthly reports,Feature
+6,Reset password,Users need an option to reset forgotten passwords,Feature
+7,Mobile responsiveness,The website does not display correctly on mobile,Improvement
+8,Fix search,Search results sometimes show irrelevant products,Bug
